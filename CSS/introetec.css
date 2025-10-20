@@ -1,0 +1,176 @@
+@font-face {
+    font-family: 'Designer.otf';
+    src: url('../designer_2/Designer.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+#APS {
+    width: 100px;
+    height: 100px;
+    
+    
+}
+
+#BD {
+    width: 100px;
+    height: 100px;
+     font-family: 'Designer.otf';
+}
+
+#BD1{
+    width: 100px;
+    height: 100px;
+     font-family: 'Designer.otf';
+}
+
+#TPA {
+    width: 100px;
+    height: 100px;
+}
+
+#TPA1 {
+    width: 100px;
+    height: 100px;
+}
+
+#FIF{
+    width: 100px;
+    height: 100px;
+    
+}
+
+#FIF1{
+    width: 100px;
+    height: 100px;
+    margin-left: 120px;
+}
+
+#FIF2{
+    width: 500px;
+    height: 300px;
+    margin-left: 120px;
+}
+
+#DDL{
+    width: 100px;
+    height: 100px;
+}
+
+#DDL1{
+    width: 100px;
+    height: 100px;
+    margin-left: 120px;
+}
+
+#PWE{
+    width: 100px;
+    height: 100px;
+}
+
+body {
+    background: linear-gradient(rgb(84, 243, 251), rgb(144, 72, 239));
+}
+
+#conteudo{
+    margin-left: 70px;
+    margin-right: 70px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#bemvindo{
+    text-align: center;
+}
+
+#titulo{
+    margin-top: 70px;
+    text-align: center;
+    color: rgb(129, 5, 135);
+    text-shadow: 3px 3px 3px rgb(255, 255, 255);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#tituloAPS{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#tituloBD{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#tituloTPA{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#tituloFIF{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#tituloDDL{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#escritaDDl{
+    color: white;
+}
+
+#tituloPWE{
+    color: rgb(249, 120, 0);
+    text-shadow: 3px 3px 3px black;
+}
+
+#escritaPWE{
+    color: white;
+}
+
+#rodapé{
+    margin-top: 20px;
+}
+
+.botao{
+  color: white;
+}
+.navbar {
+    position: fixed; /* Fixa a barra na tela */
+    top: 0;          /* Alinha a barra no topo da janela */
+    width: 100%;     /* Garante que a barra ocupe toda a largura */
+    background-color: #333; /* Cor de fundo para a barra */
+    padding: 10px 0; /* Espaçamento interno da barra */
+    font-family: 'Designer.otf';
+    
+  }
+  
+  .navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li {
+    display: inline; /* Exibe os itens na horizontal */
+    margin: 0 15px;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none;
+    font-family: 'Designer.otf';
+  }
+  
+  .conteudo {
+    padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Designer.otf';
+  }

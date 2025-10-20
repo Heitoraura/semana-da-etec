@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz das Matérias Técnicas: Parte II</title>
+  <script src="../tailwind/index.global.js"></script>
+
+  <style type="text/tailwindcss">
+    @import "tailwindcss" prefix(tw);
+    </style>
+
+  <link href="../CSS/form2.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="shortcut icon" href="../IMAGENS/formulário.png">
+ 
+  <!-- Link do SweetAlert Online -->
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+   <!-- Link do SweetAlert Local -->
+  <!-- <link rel="stylesheet" href="../SWEETALERT/sweetalert2-11.22.4/package/dist/sweetalert2.css"> -->
+  <!-- <script src="../SWEETALERT/sweetalert2-11.22.4/package/dist/sweetalert2.js"></script> -->
+  
+  <!-- Link do Bootstrap css -->
+  <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"> -->
+  <link rel="stylesheet" href="../BOOTSTRAP/bootstrap-4/css/bootstrap.min.css">
+</head>
+
+<body class=" tw:bg-gradient-to-r tw:from-cyan-200 tw:to-indigo-700">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item active"><a class="nav-link" href="../HTML/index.html">Início</a></li>
+        <li class="nav-item active"><a class="nav-link" href="../HTML/SemanadaEtecintro.html">Introdução</a></li>
+        <li class="nav-item active"><a class="nav-link" href="../HTML/Form1semanadaEtec.html">Quiz</a></li>
+        <li class="nav-item active"><a class="nav-link"
+            href="../HTML/aprofundamentosemanadaEtec.html">Aprofundamento</a></li>
+        <li class="nav-item active"><a class="nav-link" href="../HTML/projetossemanadaEtec.html">Projetos</a></li>
+        <li class="nav-item active"><a class="nav-link" href="../HTML/créditossemanadaEtec.html">Créditos</a></li>
+        <li class="nav-item active"><a class="nav-link" href="../HTML/páginafinalsemanadaEtec.html">Fim</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="titulo" class="tw:text-emerald-500">
+    <h1>Formulário sobre as Matérias Técnicas Parte II</h1>
+  </div>
+
+  <div id="conteudo">
+    <form id="formquiz1" name="formquiz1">
+
+      <div class="questoes">
+        <label>Qual software é utilizado para consertar erros de um computador?</label><br><br>
+        <input type="radio" value="Comandos de computador" name="FIF">Comandos de computador<br><br>
+        <input type="radio" value="Prompt de Comando" name="FIF">Prompt de Comando<br><br>
+        <input type="radio" value="Word" name="FIF">Word<br><br>
+
+      </div>
+      <div class="questoes"><label>Para que serve o excel?</label><br><br>
+        <input type="radio" value="Montar gráficos e planilhas" name="FIF1">Montar gráficos e planilhas<br><br>
+        <input type="radio" value="Criar imagens e planilhas" name="FIF1">Criar imagens e planilhas<br><br>
+        <input type="radio" value="Criar fórmulas matemáticas e criar arquivos de texto" name="FIF1">Criar fórmulas
+        matemáticas e criar arquivos de texto<br><br>
+      </div>
+
+      <div class="questoes"><label>Para que serve o comando color no prompt de comando?</label><br><br>
+        <input type="radio" value="Para copiar um código inteiro" name="FIF2">Para copiar um código inteiro<br><br>
+        <input type="radio" value="Para mudar a cor do texto" name="FIF2">Para mudar a cor do texto<br><br>
+        <input type="radio" value="Para rodar uma cena de Star-Wars" name="FIF2">Para rodar uma cena de
+        Star-Wars<br><br>
+      </div>
+
+      <div class="questoes">
+        <label>Para que serve o software Photoshop?</label><br><br>
+        <input type="radio" value="Para editar imagens" name="DDL">Para editar imagens<br><br>
+        <input type="radio" value="Criar uma animação" name="DDL">Criar uma animação<br><br>
+        <input type="radio" value="Criar uma arte vetorial" name="DDL">Criar uma arte vetorial<br><br>
+
+      </div>
+
+      <div class="questoes">
+        <label>Qual o softaware que podemos utilizar além do photoshop, que efetua as mesmas funções que
+          ele?</label><br><br>
+        <input type="radio" value="Photophea" name="DDL1">Photophea<br><br>
+        <input type="radio" value="After Effects" name="DDL1">After Effects<br><br>
+        <input type="radio" value="Photoshop 2" name="DDL1">Photoshop 2<br><br>
+
+      </div>
+
+      <div class="questoes"><label>O que acontece se você clicar na tecla delete, estando com uma área
+          selecionada?</label><br><br>
+        <input type="radio" value="Deleta a imagem e o seu fundo fica branco" name="DDL2">Deleta a imagem e o seu fundo
+        fica branco<br><br>
+        <input type="radio" value="Aparece uma tela e pergunta o que fazer com a área selecionada" name="DDL2">Aparece
+        uma tela e pergunta o que fazer com a área selecionada<br><br>
+        <input type="radio" value="Não deleta a sua imagem por ela estar com uma área selecionada" name="DDL2">Não
+        deleta a sua imagem por ela estar com uma área selecionada<br><br>
+      </div>
+
+      <div class="questoes"><label>Qual a primeira coisa que você DEVE FAZER assim que começar a programar? (Caso caia a
+          luz logo depois)</label><br><br>
+        <input type="radio" value="Colocar as primeiras linhas de código" name="PWE">Colocar as primeiras linhas de
+        código<br><br>
+        <input type="radio" value="Preparar a estrutura antes da programação" name="PWE">Preparar a estrutura antes da
+        programação<br><br>
+        <input type="radio" value="Dar um Auto-Save" name="PWE">Dar um Auto-Save<br><br>
+      </div>
+
+      <div class="questoes"><label>Quais framework existem entre os escritos abaixo?</label><br><br>
+        <input type="radio" value="TailWind, C# e React" name="PWE1">TailWind, C# e React<br><br>
+        <input type="radio" value="BootStrap, FLutter e CSS" name="PWE1">BootStrap, Flutter e CSS<br><br>
+        <input type="radio" value="TailWind, BootStrap e Angular" name="PWE1">TailWind, BootStrap e Angular<br><br>
+      </div>
+
+      <div class="questoes">
+        <label>Quais linguagens abaixo são consideradas linguagens de programação?</label><br><br>
+        <input type="radio" value="Python, Go e Java" name="PWE2">Python, Go e Java<br><br>
+        <input type="radio" value="BootStrap, FLutter e CSS" name="PWE2">BootStrap, FLutter e CSS<br><br>
+        <input type="radio" value="TailWind, BootStrap e Angular" name="PWE2">TailWind, BootStrap e Angular<br><br>
+      </div>
+
+
+      <button type="submit" id="botao">Corrigir</button>
+    </form>
+  </div>
+
+  <button id="btnProxima" type="button"
+    style="display:none; margin:30px auto; padding:12px 25px; font-size:16px; border-radius:10px; cursor:pointer; background-color:#3085d6; color:white; border:none;">Ir
+    para a próxima parte </button>
+
+  <div id="rodapé"></div>
+
+     <!-- Links do JS externo -->
+  <script src="../JS/quiz2.js"></script>
+    
+  <!-- Links do Pooper Jquery e bootstrap on-line -->
+   <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  
+  <!-- <script src="../jquery/jquery-3.7.1.min.js"></script>  -->
+  <!-- <script src="../popper/popper.min.js"></script> -->
+  <!-- <script src="../BOOTSTRAP/bootstrap-4/js/bootstrap.min.js"></script>  -->
+</body>
+
+</html>

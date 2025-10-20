@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'Designer.otf';
+  src: url('../designer_2/Designer.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+#créditos{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    margin-left: 450px;
+    margin-top: 200px;
+    padding-left: 30px;
+    text-align: center;
+    padding-top: 30px;
+    line-height: 1.8;
+    width: 50%;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 6px 5px;
+}
+
+body{
+  background-color:  rgb(218, 218, 19); 
+}
+
+/* .animacao {
+      width: 100px;
+      height: 100px;
+      background-color: #e91e63;
+      animation-name: mover;
+      animation-duration: 4s;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      animation-fill-mode: both;
+      animation-timing-function: ease-in-out;
+      animation-play-state: running;
+      border-radius: 50%;
+    }
+
+    @keyframes mover {
+      0% {
+        transform: translateX(0);
+        background-color: #e91e63;
+      }
+      50% {
+        transform: translateX(200px) rotate(180deg);
+        background-color: #ff9800;
+      }
+      100% {
+        transform: translateX(0) rotate(360deg);
+        background-color: #9c27b0;
+      }
+    } */
+    .navbar {
+      position: fixed; /* Fixa a barra na tela */
+      top: 0;          /* Alinha a barra no topo da janela */
+      width: 100%;     /* Garante que a barra ocupe toda a largura */
+      background-color: #171616; /* Cor de fundo para a barra */
+      padding: 10px 0; /* Espaçamento interno da barra */
+      font-family: 'Designer.otf';
+    }
+    
+    .navbar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+      font-family: 'Designer.otf';
+    }
+    
+    .navbar ul li {
+      display: inline; /* Exibe os itens na horizontal */
+      margin: 0 15px;
+      font-family: 'Designer.otf';
+    }
+    
+    .navbar ul li a {
+      color: white; /* Cor do texto dos links */
+      text-decoration: none;
+      font-family: 'Designer.otf';
+    }
+    
+    .conteudo {
+      padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+      padding-left: 20px;
+      padding-right: 20px;
+      font-family: 'Designer.otf';
+    }

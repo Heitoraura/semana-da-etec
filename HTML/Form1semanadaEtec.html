@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz das Matérias Técnicas: Parte I</title>
+    <script src="../tailwind/index.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @import "tailwindcss" prefix(tw);
+    </style>
+
+
+    <!-- Link do CSS externo -->
+    <link href="../CSS/form1etec.css" rel="stylesheet">
+    <!-- Link do SweetAlert de forma Online -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Link do SweetAlert de forma Local -->
+    <!-- <link rel="stylesheet" href="../SWEETALERT/sweetalert2-11.22.4/package/dist/sweetalert2.css">
+    <script src="../SWEETALERT/sweetalert2-11.22.4/package/dist/sweetalert2.js"></script> -->
+    
+    <!--CSS do bootstrap local-->
+    <!-- <link rel="stylesheet" href="../BOOTSTRAP/bootstrap-4/css/bootstrap.min.css"> -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <!-- Link do ícone da página -->
+    <link rel="shortcut icon" href="../IMAGENS/formulário.png">
+
+</head>
+
+<body class="tw:bg-gradient-to-r tw:from-cyan-200 tw:to-indigo-700">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/index.html">Início <span
+                            class="sr-only">(Página atual)</span></a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/SemanadaEtecintro.html">Introdução</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/Form1semanadaEtec.html">Quiz</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/aprofundamentosemanadaEtec.html">Aprofundamento</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/projetossemanadaEtec.html">Projetos</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/créditossemanadaEtec.html">Créditos</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../HTML/páginafinalsemanadaEtec.html">Fim</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div id="titulo" class="tw:text-emerald-500">
+        <h1>Formulário sobre as Matérias Técnicas Parte I</h1>
+    </div>
+
+    <div id="conteudo">
+        <form name="formquiz" method="post" id="frmparte1" onsubmit="questoes()">
+
+            <div id="questao1" class="questoes">
+                <label>Qual o nome do software usado em APS para o desenvolvimento de fluxogramas?</label><br><br>
+                <input type="radio" id="Visio" value="Microsoft Visio" name="APS">Microsoft Visio<br><br>
+                <input type="radio" id="VS Code" value="Visual Studio Code" name="APS">Visual Studio Code<br><br>
+                <input type="radio" id="Visual Studio" value="Visual Studio" name="APS">Visual Studio<br><br><br>
+            </div>
+
+
+            <div id="questao2" class="questoes">
+                <label>O que estamos vendo em APS?</label><br><br>
+                <input type="radio" id="Gerenciamento de um ciclo de programação"
+                    value="Gerenciamento de um ciclo de programação" name="APS1">Gerenciamento de um ciclo de
+                programação<br><br>
+                <input type="radio" id="Gerenciamento de um ciclo de segurança"
+                    value="Gerenciamento de um ciclo de segurança" name="APS1">Gerenciamento de um ciclo de
+                segurança<br><br>
+                <input type="radio" id="Gerenciamento de um ciclo de sistema"
+                    value="Gerenciamento de um ciclo de sistema" name="APS1">Gerenciamento de um ciclo de
+                sistema<br><br><br>
+            </div>
+
+
+            <div id="questao3" class="questoes">
+                <label>Qual o nome da matéria APS?</label><br><br>
+                <input type="radio" id="Análise e Projetos de sistemas" value="Análise e Projetos de sistemas"
+                    name="APS2">Análise e Projetos de sistemas<br><br>
+                <input type="radio" id="Analista de Peidos Suculantes" value="Análise Protótipos de sistemas"
+                    name="APS2">Análise Protótipos de sistemas<br><br>
+                <input type="radio" id="Análise para Programação de sistemas"
+                    value="Análise para Programação de sistemas" name="APS2">Análise para Programação de
+                sistemas<br><br><br>
+            </div>
+
+
+            <div id="questao4" class="questoes">
+                <label>Quais softwares estamos usando em BD?</label><br><br>
+                <input type="radio" id="SSMS e Photoshop" value="SSMS e Photoshop" name="BD">SSMS e Photoshop<br><br>
+                <input type="radio" id="SSMS e Visual Studio" value="SSMS e Visual Studio" name="BD">SSMS e Visual
+                Studio<br><br>
+                <input type="radio" id="SSMS e Visual Studio Code" value="SSMS e Visual Studio Code" name="BD">SSMS e
+                Visual Studio Code<br><br><br>
+            </div>
+
+            <div id="questao5" class="questoes">
+                <label>O que estamos desenvolvendo no software da resposta acima, com logo roxa?</label><br><br>
+                <input type="radio" id="Exibições" value="Exibições" name="BD1">Exibições<br><br>
+                <input type="radio" id="Tabelas" value="Tabelas" name="BD1">Tabelas<br><br>
+                <input type="radio" id="Procedimentos armazenados" value="Procedimentos armazenados"
+                    name="BD1">Procedimentos armazenados<br><br><br>
+            </div>
+
+
+            <div id="questao6" class="questoes">
+                <label>Qual a linguagem de programação utlizada no SSMS?</label><br><br>
+                <input type="radio" id="SQL Server" value="SQL Server" name="BD2">SQL Server<br><br>
+                <input type="radio" id="SQL" value="SQL" name="BD2">SQL<br><br>
+                <input type="radio" id="MySQL" value="MySQL" name="BD2">MySQL<br><br><br>
+            </div>
+
+
+            <div id="questao7" class="questoes">
+                <label>Qual a matéria que utilizamos o software Portugol?</label><br><br>
+                <input type="radio" id="PWE" value="PWE" name="TPA">PWE<br><br>
+                <input type="radio" id="APS" value="APS" name="TPA">APS<br><br>
+                <input type="radio" id="TPA" value="TPA" name="TPA">TPA<br><br><br>
+            </div>
+
+
+            <div id="questao8" class="questoes">
+                <label>Qual o idioma que o Portugol utiliza em sua escrita?</label><br><br>
+                <input type="radio" id="Português" value="Português" name="TPA1">Português<br><br>
+                <input type="radio" id="Inglês" value="Inglês" name="TPA1">Inglês<br><br>
+                <input type="radio" id="Espanhol" value="Espanhol" name="TPA1">Espanhol<br><br><br>
+            </div>
+
+
+            <div id="questao9" class="questoes">
+                <label>O software Portugol serve para que?</label><br><br>
+                <input type="radio" id="Fazer uma programação mobile" value="Fazer uma programação mobile"
+                    name="TPA2">Fazer uma programação mobile<br><br>
+                <input type="radio" id="Fazer uma página web" value="Fazer uma página web" name="TPA2">Fazer uma página
+                web<br><br>
+                <input type="radio" id="Treinar lógica de programação" value="Treinar lógica de programação"
+                    name="TPA2">Treinar lógica de programação<br><br><br>
+            </div>
+            <!-- <a href="../HTML/form2semanadaEtec.html" class="botao">Ir para Outra Página</a> -->
+
+            <button type="submit" class="botao">Próxima</button>
+            <!-- <button class="botao">Próxima</button> -->
+
+        </form>
+    </div>
+    
+    <button id="irparaparte2">Ir para a segunda parte</button>
+
+    <div id="rodapé">
+
+    </div>
+<!-- Link do JS externo -->
+    <script src="../JS/quiz1.js"></script>
+    
+       <!-- Links do Pooper Jquery e bootstrap on-line -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <!--J-Query do bootstrap local-->
+    <!-- <script src="../jquery/jquery-3.7.1.min.js"></script> -->
+    <!--Popper do bootstrap local-->
+    <!-- <script src="../popper/popper.min.js"></script> -->
+    <!--JS do bootstrap local-->
+    <!-- <script src="../BOOTSTRAP/bootstrap-4/js/bootstrap.min.js"></script> -->
+</body>
+
+</html>

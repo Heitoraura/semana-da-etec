@@ -1,0 +1,95 @@
+@font-face {
+  font-family: 'Designer.otf';
+  src: url('../designer_2/Designer.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+#IntroCurso {
+    margin-left: 70px;
+    margin-right: 70px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#desenvolvimento {
+    margin-left: 70px;
+    margin-right: 70px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#aprofundamento {
+    margin-left: 70px;
+    margin-right: 70px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#LC {
+    border-radius: 5px;
+    box-shadow: 4px 4px rgb(0, 0, 0);
+    margin-left: calc(50vw - 150px);    
+}
+
+h3 {
+    margin-top: 70px;
+    text-align: center;
+    color: rgb(22, 142, 228);
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#projeto {
+    position: sticky;
+    display: flex;
+    flex-direction: row-reverse;
+    bottom: 12px;
+    margin-right: 12px;
+}
+
+#rodapé{
+  margin-top: 20px;
+}
+
+.navbar {
+    position: fixed; /* Fixa a barra na tela */
+    top: 0;          /* Alinha a barra no topo da janela */
+    width: 100%;     /* Garante que a barra ocupe toda a largura */
+    background-color: #0c0b0b; /* Cor de fundo para a barra */
+    padding: 10px 0; /* Espaçamento interno da barra */
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li {
+    display: inline; /* Exibe os itens na horizontal */
+    margin: 0 15px;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none;
+    font-family: 'Designer.otf';
+  }
+  
+  .conteudo {
+    padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Designer.otf';
+  }

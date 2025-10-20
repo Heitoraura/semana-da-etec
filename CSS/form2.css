@@ -1,0 +1,110 @@
+/* body {
+    background: linear-gradient(rgb(229, 192, 173), rgb(221, 161, 32));
+    /*Para o site não quebrar no mobile*/
+/* height: 100dvh; 
+} */
+
+@font-face {
+  font-family: 'Designer.otf';
+  src: url('../designer_2/Designer.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+#conteudo {
+  margin-left: 70px;
+  margin-right: 70px;
+  margin-top: 80px;
+  font-family: 'Designer.otf';
+  text-align: justify;
+  font-size: 17px;
+}
+
+#titulo {
+  margin-top: 70px;
+  text-align: center;
+  text-shadow: 2.5px 2.5px 2px rgb(0, 0, 0);
+  font-family: 'Designer.otf';
+  margin-bottom: 40px;
+}
+
+#botao {
+  border-radius: 12px;
+  box-shadow: 1.5px 1.5px black;
+  background-color: rgb(24, 100, 260);
+  color: rgb(255, 255, 255);
+  /*O padding-left ele aumentou o tamanho do botão e o padding-right alinhou ao centro a escrita
+(os dois paddings tem que ter o mesmo valor para alinhar a escrita)*/
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 0px;
+  text-align: center;
+  justify-content: center;
+  padding-bottom: 0px;
+  height: 25px;
+  width: 150px;
+  margin-left: 150px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+#rodapé {
+  margin-top: 20px;
+}
+
+.questoes {
+  margin-top: 40px;
+  line-height: 1.8;
+  width: 40%;
+  background-color: white;
+  border-radius: 25px;
+  box-shadow: 6px 5px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-right: 15px;
+}
+
+.navbar {
+  position: fixed;
+  /* Fixa a barra na tela */
+  top: 0;
+  /* Alinha a barra no topo da janela */
+  width: 100%;
+  /* Garante que a barra ocupe toda a largura */
+  background-color: #333;
+  /* Cor de fundo para a barra */
+  padding: 10px 0;
+  /* Espaçamento interno da barra */
+  font-family: 'Designer.otf';
+  
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  font-family: 'Designer.otf';
+}
+
+.navbar ul li {
+  display: inline;
+  /* Exibe os itens na horizontal */
+  margin: 0 15px;
+  font-family: 'Designer.otf';
+}
+
+.navbar ul li a {
+  color: white;
+  /* Cor do texto dos links */
+  text-decoration: none;
+  font-family: 'Designer.otf';
+}
+
+.conteudo {
+  padding-top: 60px;
+  /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+  padding-left: 20px;
+  padding-right: 20px;
+  font-family: 'Designer.otf';
+}

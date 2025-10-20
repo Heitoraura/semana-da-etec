@@ -1,0 +1,71 @@
+@font-face {
+  font-family: 'Designer.otf';
+  src: url('../designer_2/Designer.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    margin: 0px;
+    height: 100vh;
+    background: linear-gradient(rgb(0, 255, 170), rgb(38, 125, 255));
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* color: rgb(255, 0, 0); */
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+
+h1 {
+    font-weight: bold;
+    color: rgb(70, 7, 187);
+    text-shadow: 3px 3px 4px rgb(134, 134, 134);
+    font-size: 50px;
+}
+
+
+.botao {
+    position: absolute;
+    bottom: 12px;
+    right: 24px;
+    color: rgb(255, 255, 255);
+}
+  .navbar {
+    position: fixed; /* Fixa a barra na tela */
+    top: 0;          /* Alinha a barra no topo da janela */
+    width: 100%;     /* Garante que a barra ocupe toda a largura */
+    background-color: #333; /* Cor de fundo para a barra */
+    padding: 10px 0; /* Espaçamento interno da barra */
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li {
+    display: inline; /* Exibe os itens na horizontal */
+    margin: 0 15px;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none;
+    font-family: 'Designer.otf';
+  }
+  
+  .conteudo {
+    padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Designer.otf';
+  }

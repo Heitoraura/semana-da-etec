@@ -1,0 +1,206 @@
+@font-face {
+    font-family: 'Designer.otf';
+    src: url('../designer_2/Designer.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+body {
+    background: linear-gradient(rgb(9, 149, 230), crimson);
+    /* height: 100vw; */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.fundo {
+    /* background-image: linear-gradient(45deg, black, crimson);
+    height: 100vh; */
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.calculadora {
+    /* position: absolute; */
+    width: max-content;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* top: 50%;
+    left: 50%; */
+    /* transform: translate(-50%, -50%); */
+    border-radius: 15px;
+    padding: 15px;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+.botao {
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 3px;
+    background-color: rgb(31, 31, 31);
+    color: white;
+    border: none;
+}
+
+.botao:hover {
+    background-color: black;
+}
+
+#resultado {
+    width: 207px;
+    background-color: white;
+    height: 50px;
+    margin: 5px;
+    font-size: 25px;
+    color: black;
+    text-align: right;
+    padding: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+
+/* 2°Projeto */
+
+#txtnome4 {
+    height: 200px;
+    width: 850px;
+    border-radius: 12px;
+    box-shadow: 4px 3px;
+
+}
+
+#Titulo {
+    color: rgb(0, 85, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 3px 2px 2px black;
+}
+
+#Subtitulo {
+    color: rgb(0, 85, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 2px 1.5px 2px black;
+}
+
+body {
+    background-color: aqua;
+}
+
+#container {
+    background-color: white;
+    width: 70%;
+    height: 100%;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 4px 3px;
+    padding-left: 30px;
+
+}
+
+.txtnome{
+    border-radius: 12px;
+    box-shadow: 4px 3px;
+    padding-inline: 8px;/*O padding right e left juntos*/
+}
+
+#txtnome4{
+    padding-inline: 8px;
+    
+}
+
+#enviar {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 300px;
+    border-radius: 12px;
+    box-shadow: 3px 3px black;
+    background-color: rgb(24, 100, 260);
+    color: rgb(255, 255, 255);
+    width: 100px;
+}
+
+/*Deixar o botão mais claro quando clicar*/
+#enviar:hover {
+    background-color: rgb(30, 127, 254);
+}
+
+/*Deixar o botão mais claro quando clicar*/
+#cancelar:hover {
+    background-color: rgb(300, 42, 42);
+}
+
+#cancelar {
+    border-radius: 12px;
+    box-shadow: 3px 3px black;
+    margin-left: 20px;
+    background-color: red;
+    color: white;
+    width: 100px;
+}
+
+#categoriaa {
+    border-radius: 12px;
+    box-shadow: 4px 3px;
+}
+
+#pai {
+    margin-top: 100px;
+    margin-bottom: 20px;
+
+}
+
+#calc {
+    margin-top: 80px;
+    margin-bottom: 20px;
+
+}
+.navbar {
+    position: fixed; /* Fixa a barra na tela */
+    top: 0;          /* Alinha a barra no topo da janela */
+    width: 100%;     /* Garante que a barra ocupe toda a largura */
+    background-color: #333; /* Cor de fundo para a barra */
+    padding: 10px 0; /* Espaçamento interno da barra */
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li {
+    display: inline; /* Exibe os itens na horizontal */
+    margin: 0 15px;
+    font-family: 'Designer.otf';
+  }
+  
+  .navbar ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none;
+    font-family: 'Designer.otf';
+  }
+  
+  .conteudo {
+    padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Designer.otf';
+  }
+
+  #linha{
+    border: black;
+  }

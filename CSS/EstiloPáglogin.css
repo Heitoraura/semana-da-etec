@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: right; 
+    align-items: center; 
+    background-image: url("../IMAGEM/lo-fi-room-4fe21f8im3q04d55.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-box {
+    width: 350px;
+    background: rgba(0, 0, 0, 0.5);
+    color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    margin: 70px;
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input[type="email"],
+input[type="password"] {
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#Enviar {
+    background-color: rgb(4, 102, 4);
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#Enviar:hover {
+    background-color: rgb(18, 139, 18);
+}
+.navbar {
+    position: fixed; /* Fixa a barra na tela */
+    top: 0;          /* Alinha a barra no topo da janela */
+    width: 100%;     /* Garante que a barra ocupe toda a largura */
+    background-color: #1b1a1a; /* Cor de fundo para a barra */
+    padding: 10px 0; /* Espaçamento interno da barra */
+  }
+  
+  .navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .navbar ul li {
+    display: inline; /* Exibe os itens na horizontal */
+    margin: 0 15px;
+  }
+  
+  .navbar ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none;
+  }
+  
+  .conteudo {
+    padding-top: 60px; /* Adiciona espaço para a navbar não sobrepor o conteúdo */
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.form-options a {
+    color: #4bc0b8;
+    text-decoration: none;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .login-box {
+        width: 90%;
+    }
+}
